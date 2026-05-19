@@ -28,7 +28,7 @@ This project helps beginners learn:
 todo_cli/
 │
 ├── todo.py
-├── tasks.json now used sqlite
+├── tasks.json (now used -> sqlite)
 └── README.md
 ```
 
