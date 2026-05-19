@@ -175,6 +175,15 @@ Possible enhancements:
 
 ---
 
+
+# requirements.txt
+
+```txt
+# No external dependencies required
+# Uses only Python standard library
+
+```
+
 # Author
 
 Abhishek Tanwar
